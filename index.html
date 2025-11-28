@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marks Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Student Marks Record</h2>
+
+    <div class="controls">
+        <select id="subjectFilter">
+            <option value="all">All Subjects</option>
+            <option value="maths">Maths</option>
+            <option value="science">Science</option>
+            <option value="english">English</option>
+        </select>
+
+        <input type="number" id="minMarks" placeholder="Min Marks">
+        <input type="number" id="maxMarks" placeholder="Max Marks">
+
+        <button id="applyFilter">Filter</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th data-col="name">Name</th>
+                <th data-col="maths">Maths</th>
+                <th data-col="science">Science</th>
+                <th data-col="english">English</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
